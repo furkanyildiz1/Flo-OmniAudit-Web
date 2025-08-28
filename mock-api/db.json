@@ -1,0 +1,445 @@
+{
+  "fcm_log": [
+    {
+      "notification_id": 3,
+      "endpoint": "mock-fcm",
+      "payload": {
+        "title": "yeni hafta",
+        "type": "price_drop",
+        "data": {
+          "pricedrop": 22
+        }
+      },
+      "sent_at": "2025-08-25T18:02:06.900Z",
+      "id": 1
+    },
+    {
+      "notification_id": 4,
+      "endpoint": "mock-fcm",
+      "payload": {
+        "title": "yeni abonelere özel indirim",
+        "type": "abandoned_cart",
+        "data": {
+          "indirimbende": 150
+        }
+      },
+      "sent_at": "2025-08-26T11:52:34.760Z",
+      "id": 2
+    },
+    {
+      "notification_id": 5,
+      "endpoint": "mock-fcm",
+      "payload": {
+        "title": "bildirim deneme",
+        "type": "back_in_stock",
+        "data": {
+          "notification_deneme": "oldu_gibi"
+        }
+      },
+      "sent_at": "2025-08-26T12:19:21.469Z",
+      "id": 3
+    },
+    {
+      "notification_id": 5,
+      "endpoint": "device-local",
+      "payload": {
+        "title": "bildirim deneme",
+        "body": "Stok güncellendi",
+        "data": {
+          "notification_deneme": "oldu_gibi"
+        }
+      },
+      "sent_at": "2025-08-26T12:19:18.095Z",
+      "id": 4
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "type": "promo",
+      "title": "Haftanın indirimi %20",
+      "payload": {
+        "promo_id": 1
+      },
+      "status": "sent",
+      "created_at": "2025-08-25T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "type": "back_in_stock",
+      "title": "SKU 1001 yeniden stokta!",
+      "payload": {
+        "variant_id": 1001
+      },
+      "status": "sent",
+      "created_at": "2025-08-25T11:00:00Z"
+    },
+    {
+      "type": "price_drop",
+      "title": "yeni hafta",
+      "payload": {
+        "pricedrop": 22
+      },
+      "status": "sent",
+      "created_at": "2025-08-25T17:42:46.662Z",
+      "id": 3
+    },
+    {
+      "type": "abandoned_cart",
+      "title": "yeni abonelere özel indirim",
+      "payload": {
+        "indirimbende": 150
+      },
+      "status": "sent",
+      "created_at": "2025-08-26T11:52:32.411Z",
+      "id": 4
+    },
+    {
+      "type": "back_in_stock",
+      "title": "bildirim deneme",
+      "payload": {
+        "notification_deneme": "oldu_gibi"
+      },
+      "status": "sent",
+      "created_at": "2025-08-26T12:19:19.480Z",
+      "id": 5
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "variant_id": 1001,
+      "date": "2025-08-10",
+      "qty": 2
+    },
+    {
+      "id": 2,
+      "variant_id": 1001,
+      "date": "2025-08-11",
+      "qty": 1
+    },
+    {
+      "id": 3,
+      "variant_id": 1001,
+      "date": "2025-08-12",
+      "qty": 0
+    },
+    {
+      "id": 4,
+      "variant_id": 1001,
+      "date": "2025-08-13",
+      "qty": 3
+    },
+    {
+      "id": 5,
+      "variant_id": 1001,
+      "date": "2025-08-14",
+      "qty": 2
+    },
+    {
+      "id": 6,
+      "variant_id": 1001,
+      "date": "2025-08-15",
+      "qty": 1
+    },
+    {
+      "id": 7,
+      "variant_id": 1001,
+      "date": "2025-08-16",
+      "qty": 2
+    },
+    {
+      "id": 8,
+      "variant_id": 1001,
+      "date": "2025-08-17",
+      "qty": 1
+    },
+    {
+      "id": 9,
+      "variant_id": 1002,
+      "date": "2025-08-16",
+      "qty": 1
+    },
+    {
+      "id": 10,
+      "variant_id": 1002,
+      "date": "2025-08-17",
+      "qty": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "order_id": "ORD-1001",
+      "variant_id": 1001,
+      "qty": 1,
+      "allocated_location": "STO-01",
+      "status": "allocated",
+      "created_at": "2025-08-25T12:30:00Z"
+    },
+    {
+      "order_id": "REPL-4-1756142573769",
+      "variant_id": 4,
+      "qty": 12,
+      "allocated_location": "WTM-56",
+      "status": "replenishment",
+      "created_at": "2025-08-25T17:22:53.769Z",
+      "id": 2
+    },
+    {
+      "order_id": "REPL-1002-1756142573770",
+      "variant_id": 1002,
+      "qty": 3,
+      "allocated_location": "STO-02",
+      "status": "replenishment",
+      "created_at": "2025-08-25T17:22:53.770Z",
+      "id": 3
+    },
+    {
+      "order_id": "REPL-1001-1756142573771",
+      "variant_id": 1001,
+      "qty": 2,
+      "allocated_location": "STO-01",
+      "status": "replenishment",
+      "created_at": "2025-08-25T17:22:53.771Z",
+      "id": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "sku": "P-1001",
+      "name": "Sneaker X",
+      "category": "sneaker",
+      "season": "SS25"
+    }
+  ],
+  "variants": [
+    {
+      "sku": "1001-RED-42",
+      "product_id": 1,
+      "price": 1299.99,
+      "vat": 20,
+      "active": true,
+      "id": 1
+    },
+    {
+      "sku": "100-Blue-45",
+      "product_id": 2,
+      "price": 1399.9,
+      "vat": 20,
+      "active": true,
+      "id": 2
+    },
+    {
+      "sku": "undefined",
+      "product_id": null,
+      "price": 0,
+      "vat": 20,
+      "active": false,
+      "id": 5
+    },
+    {
+      "sku": "undefined",
+      "product_id": null,
+      "price": null,
+      "vat": 20,
+      "active": true,
+      "id": 6
+    },
+    {
+      "sku": "undefined",
+      "product_id": null,
+      "price": null,
+      "vat": 20,
+      "active": true,
+      "id": 7
+    },
+    {
+      "sku": "undefined",
+      "product_id": null,
+      "price": null,
+      "vat": 20,
+      "active": true,
+      "id": 8
+    }
+  ],
+  "trends": [
+    {
+      "id": 1,
+      "slot_id": "wk-1",
+      "period": "week",
+      "title": "Haftanın Trendleri",
+      "banner_url": "/img/banner-week.png",
+      "sku_list": [
+        1001,
+        1002,
+        1003
+      ],
+      "priority": 10,
+      "items": [
+        {
+          "variant_id": 1001,
+          "price": 1299.9,
+          "stock": 12
+        },
+        {
+          "variant_id": 1002,
+          "price": 999.9,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slot_id": "mo-9",
+      "period": "month",
+      "title": "Eylül Öne Çıkanlar",
+      "banner_url": "/img/banner-sep.png",
+      "sku_list": [
+        2001,
+        2002
+      ],
+      "priority": 5,
+      "items": [
+        {
+          "variant_id": 2001,
+          "price": 1599,
+          "stock": 25
+        },
+        {
+          "variant_id": 2002,
+          "price": 899,
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "slot_id": "wk-7",
+      "period": "week",
+      "title": "yeni hafta",
+      "banner_url": "https://example.com/banner2.png",
+      "sku_list": [
+        3001,
+        3002,
+        3003
+      ],
+      "priority": 4,
+      "items": [],
+      "id": 3
+    },
+    {
+      "slot_id": "wk-6",
+      "period": "week",
+      "title": "yeni hafta",
+      "banner_url": "https://example.com/banner2.png",
+      "sku_list": [
+        3001,
+        3002,
+        3003
+      ],
+      "priority": 10,
+      "items": [],
+      "id": 4
+    },
+    {
+      "slot_id": "xx-2",
+      "period": "month",
+      "title": "bilmem",
+      "banner_url": "https://example.com/banner2.png",
+      "sku_list": [
+        2001,
+        3002
+      ],
+      "priority": 10,
+      "items": [],
+      "id": 5
+    }
+  ],
+  "inventory": [
+    {
+      "id": 1,
+      "variant_id": 1001,
+      "location_id": "STO-01",
+      "on_hand": 12,
+      "reserved": 1,
+      "safety_stock": 3,
+      "eta": null,
+      "updated_at": "2025-08-24T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "variant_id": 1002,
+      "location_id": "STO-02",
+      "on_hand": 0,
+      "reserved": 0,
+      "safety_stock": 2,
+      "eta": "2025-08-28",
+      "updated_at": "2025-08-24T09:45:00Z"
+    },
+    {
+      "id": 3,
+      "variant_id": 2001,
+      "location_id": "WHS-TR",
+      "on_hand": 25,
+      "reserved": 3,
+      "safety_stock": 4,
+      "eta": null,
+      "updated_at": "2025-08-24T10:00:00Z"
+    },
+    {
+      "variant_id": 4,
+      "location_id": "WTM-56",
+      "on_hand": 10,
+      "reserved": 2,
+      "safety_stock": 20,
+      "eta": "2025-10-10",
+      "updated_at": "2025-08-25T14:12:29.617Z",
+      "id": 4
+    }
+  ],
+  "promotions": [
+    {
+      "id": 1,
+      "promo_id": 1,
+      "type": "percent",
+      "rule_json": {
+        "category": "sneaker",
+        "discount": 20,
+        "min_basket": 500
+      },
+      "start_at": "2025-09-01",
+      "end_at": "2025-09-15",
+      "segment": "ALL"
+    },
+    {
+      "type": "amount",
+      "segment": "ALL",
+      "rule_json": {
+        "category": "sneaker",
+        "amount": 100
+      },
+      "start_at": "2025-08-28",
+      "end_at": "2026-10-10",
+      "id": 2
+    }
+  ],
+  "reservations": [
+    {
+      "variant_id": 3003,
+      "qty": 1,
+      "customer_id": "MOBILE-USER",
+      "expires_at": "2025-08-26T12:05:22.001Z",
+      "id": 3
+    },
+    {
+      "variant_id": 1001,
+      "qty": 1,
+      "customer_id": "MOBILE-USER",
+      "expires_at": "2025-08-26T12:22:19.717Z",
+      "id": 4
+    }
+  ],
+  "subscriptions": []
+}

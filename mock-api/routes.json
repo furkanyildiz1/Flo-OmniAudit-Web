@@ -1,0 +1,7 @@
+{
+  "/api/trends": "/trends",
+  "/api/inventory/availability": "/inventory",
+  "/api/promotions": "/promotions",
+  "/api/reservations": "/reservations",
+  "/api/alerts/subscribe": "/subscriptions"
+}
